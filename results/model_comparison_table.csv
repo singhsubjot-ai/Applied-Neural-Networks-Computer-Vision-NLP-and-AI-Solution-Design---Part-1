@@ -1,0 +1,7 @@
+Experiment,Hidden Layers,Activation,Learning Rate,Batch Size,Epochs Trained,Test Accuracy,Test Loss,F1 Score
+Baseline,"[64, 32]",relu,0.001,32,24,0.985,0.0612,0.0
+Deeper Net,"[128, 64, 32]",relu,0.001,32,16,0.985,0.0561,0.0
+High LR,"[64, 32]",relu,0.01,32,14,0.985,0.0679,0.0
+Low LR,"[64, 32]",relu,0.0001,32,100,0.985,0.0659,0.0
+Large Batch,"[64, 32]",relu,0.001,128,60,0.985,0.061,0.0
+Tanh Act,"[64, 32]",tanh,0.001,32,32,0.985,0.0544,0.0
